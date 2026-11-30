@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AbuBakr Ajmal — Database Administrator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1a1f;
+    --ground:#f6f4ee;
+    --panel:#ffffff;
+    --line: rgba(15,26,31,0.10);
+    --muted: #5b6b70;
+    --accent: #0d9488;
+    --accent-ink: #072a2e;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--ground); font-family:'Inter',system-ui,sans-serif; color:var(--ink); }
+  h1,h2,h3{ font-family:'Space Grotesk',system-ui,sans-serif; margin:0; letter-spacing:-0.01em; }
+  a{ color:var(--accent-ink); }
+  a:hover{ color:var(--accent); }
+  .mono{ font-family:'JetBrains Mono', monospace; }
+  ::selection{ background: var(--accent); color:#fff; }
+  ul{margin:0;padding:0;}
+</style>
+</head>
+<body>
+
+<div style="width:100%; max-width:100%; display:flex; flex-direction:column; background:var(--ground); color:var(--ink);">
+
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:50; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding:16px clamp(20px,5vw,72px); background:rgba(246,244,238,0.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);">
+    <a href="#top" style="text-decoration:none; display:flex; align-items:center; gap:10px;">
+      <span style="width:34px; height:34px; border-radius:9px; background:var(--accent); display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Space Grotesk'; font-weight:700; font-size:15px;">AA</span>
+      <span style="font-family:'Space Grotesk'; font-weight:600; font-size:16px; color:var(--ink);">AbuBakr Ajmal</span>
+    </a>
+    <div style="display:flex; align-items:center; gap:clamp(12px,2vw,28px); font-size:14px; font-weight:500;">
+      <a href="#about" style="text-decoration:none;">About</a>
+      <a href="#experience" style="text-decoration:none;">Experience</a>
+      <a href="#skills" style="text-decoration:none;">Skills</a>
+      <a href="#projects" style="text-decoration:none;">Projects</a>
+      <a href="#contact" style="text-decoration:none; padding:8px 16px; background:var(--ink); color:var(--ground); border-radius:999px;">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="top" style="padding:clamp(56px,9vw,112px) clamp(20px,5vw,72px) clamp(40px,6vw,72px); display:flex; flex-wrap:wrap; gap:48px; align-items:flex-end; justify-content:space-between; border-bottom:1px solid var(--line); background:
+    radial-gradient(900px 420px at 85% -10%, rgba(13,148,136,0.14), transparent 60%), var(--ground);">
+    <div style="flex:999 1 480px; min-width:0; max-width:760px;">
+      <div class="mono" style="font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin-bottom:18px;">Database Administrator &middot; Data &amp; BI</div>
+      <h1 style="font-size:clamp(36px,5.2vw,64px); line-height:1.05; font-weight:700;">Muhammad AbuBakr Ajmal</h1>
+      <p style="margin-top:22px; font-size:clamp(16px,1.6vw,19px); line-height:1.6; color:var(--muted); max-width:62ch;">
+        Data Science graduate turned database practitioner — I build, clean, and safeguard the datasets businesses run on. Hands-on with SQL, Excel-based data operations, validation pipelines, and BI reporting, with an eye on growing into BI dashboard implementation and enterprise data solutions.
+      </p>
+      <div style="margin-top:32px; display:flex; flex-wrap:wrap; gap:12px;">
+        <a href="mailto:muhammadabubakrajmal@gmail.com" style="text-decoration:none; padding:12px 22px; background:var(--ink); color:var(--ground); border-radius:999px; font-weight:600; font-size:14px;">Email me</a>
+        <a href="https://www.linkedin.com/in/muhammad-abubakr-ajmal" style="text-decoration:none; padding:12px 22px; border:1px solid var(--line); border-radius:999px; font-weight:600; font-size:14px; color:var(--ink);">LinkedIn</a>
+        <a href="https://wa.me/923156036130" style="text-decoration:none; padding:12px 22px; border:1px solid var(--line); border-radius:999px; font-weight:600; font-size:14px; color:var(--ink);">WhatsApp</a>
+      </div>
+    </div>
+    <div style="flex:1 1 240px; min-width:220px; max-width:320px; display:flex; flex-direction:column; gap:14px; background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:24px;">
+      <div class="mono" style="font-size:12px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted);">Quick facts</div>
+      <div style="display:flex; flex-direction:column; gap:10px; font-size:14px;">
+        <div style="display:flex; justify-content:space-between; gap:12px;"><span style="color:var(--muted);">Based in</span><span>Lahore, Pakistan</span></div>
+        <div style="display:flex; justify-content:space-between; gap:12px;"><span style="color:var(--muted);">Phone</span><span>+92 315 6036130</span></div>
+        <div style="display:flex; justify-content:space-between; gap:12px;"><span style="color:var(--muted);">Current role</span><span>Database Manager</span></div>
+        <div style="display:flex; justify-content:space-between; gap:12px;"><span style="color:var(--muted);">Since</span><span>Mar 2024</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" style="padding:clamp(48px,7vw,88px) clamp(20px,5vw,72px); display:flex; flex-wrap:wrap; gap:40px; border-bottom:1px solid var(--line);">
+    <div style="flex:1 1 220px; min-width:200px;">
+      <div class="mono" style="font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-ink);">01 — About</div>
+      <h2 style="font-size:clamp(24px,2.6vw,32px); margin-top:10px;">What I do</h2>
+    </div>
+    <div style="flex:999 1 420px; min-width:0; max-width:760px; font-size:16px; line-height:1.7; color:var(--muted);">
+      <p>I manage and maintain operational data across teams — keeping it accurate, consistent, and well-documented. Day to day that means validating and cleansing records, chasing down duplicates, writing SOPs, and turning raw data into operational reports that managers actually use for decisions.</p>
+      <p style="margin-top:14px;">Earlier roles had me building and maintaining databases end-to-end for multiple domains, and leading a small team of database associates. I'm now pushing further into BI dashboards, SQL development, and enterprise-grade data solutions.</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" style="padding:clamp(48px,7vw,88px) clamp(20px,5vw,72px); border-bottom:1px solid var(--line);">
+    <div class="mono" style="font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-ink);">02 — Experience</div>
+    <h2 style="font-size:clamp(24px,2.6vw,32px); margin-top:10px; margin-bottom:36px;">Where I've worked</h2>
+
+    <div style="display:flex; flex-direction:column; gap:0;">
+
+      <div style="display:flex; gap:28px; padding:26px 0; border-top:1px solid var(--line);">
+        <div style="flex:0 0 160px; color:var(--muted); font-size:14px;" class="mono">Mar 2024 — Present</div>
+        <div style="flex:1 1 auto; min-width:0;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px;">
+            <h3 style="font-size:18px; font-weight:600;">Database Manager</h3>
+            <span style="font-size:13px; color:var(--muted);">Work Horizon &middot; Lahore, Pakistan</span>
+          </div>
+          <ul style="margin:14px 0 0; padding-left:20px; color:var(--muted); font-size:15px; line-height:1.7;">
+            <li>Manage and maintain operational data in Excel and Google Sheets, ensuring accuracy, consistency, and integrity.</li>
+            <li>Perform data validation, cleansing, standardization, and duplicate identification to improve data quality.</li>
+            <li>Prepare and maintain operational reports that support management decisions and business activities.</li>
+            <li>Develop and maintain documentation, workflows, and standard operating procedures (SOPs).</li>
+            <li>Coordinate with internal teams to resolve data discrepancies and improve operational processes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:28px; padding:26px 0; border-top:1px solid var(--line);">
+        <div style="flex:0 0 160px; color:var(--muted); font-size:14px;" class="mono">Dec 2023 — Apr 2025</div>
+        <div style="flex:1 1 auto; min-width:0;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px;">
+            <h3 style="font-size:18px; font-weight:600;">Database Administrator</h3>
+            <span style="font-size:13px; color:var(--muted);">North American Staffing Service &middot; North York, Canada</span>
+          </div>
+          <ul style="margin:14px 0 0; padding-left:20px; color:var(--muted); font-size:15px; line-height:1.7;">
+            <li>Developed, improved, and maintained new and existing databases across multiple domains.</li>
+            <li>Searched external sources for keyword-matched data and imported it into the main database in the required format.</li>
+            <li>Kept records accurate, current, and free of duplicates.</li>
+            <li>Led a small team of Database Associates.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:28px; padding:26px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+        <div style="flex:0 0 160px; color:var(--muted); font-size:14px;" class="mono">Jan 2023 — Mar 2023</div>
+        <div style="flex:1 1 auto; min-width:0;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px;">
+            <h3 style="font-size:18px; font-weight:600;">Data Scientist Intern</h3>
+            <span style="font-size:13px; color:var(--muted);">Technocolabs Software &middot; Indore, India</span>
+          </div>
+          <ul style="margin:14px 0 0; padding-left:20px; color:var(--muted); font-size:15px; line-height:1.7;">
+            <li>Performed exploratory data analysis (EDA) using Python and SQL.</li>
+            <li>Cleaned, transformed, and validated datasets for analytical work.</li>
+            <li>Identified trends, missing values, and inconsistencies across datasets.</li>
+            <li>Prepared high-quality datasets for predictive modelling.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" style="padding:clamp(48px,7vw,88px) clamp(20px,5vw,72px); border-bottom:1px solid var(--line); background:var(--panel);">
+    <div class="mono" style="font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-ink);">03 — Skills</div>
+    <h2 style="font-size:clamp(24px,2.6vw,32px); margin-top:10px; margin-bottom:28px;">Tools &amp; technologies</h2>
+    <div style="display:flex; flex-wrap:wrap; gap:10px;">
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Microsoft Excel</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">SQL</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">MySQL</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Python</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Power BI</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Tableau</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Google Sheets</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Data Validation</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Data Cleansing</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Jupyter Notebook</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Data Visualization</span>
+      <span style="padding:9px 16px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; background:var(--ground);">Business Intelligence</span>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section style="padding:clamp(48px,7vw,88px) clamp(20px,5vw,72px); border-bottom:1px solid var(--line);">
+    <div class="mono" style="font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-ink);">04 — Certifications</div>
+    <h2 style="font-size:clamp(24px,2.6vw,32px); margin-top:10px; margin-bottom:28px;">Certifications</h2>
+    <div style="display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px;">
+
+      <div style="border:1px solid var(--line); border-radius:14px; padding:22px; background:var(--panel);">
+        <div class="mono" style="font-size:12px; color:var(--muted); margin-bottom:8px;">Coursera &middot; Jul 2026</div>
+        <div style="font-weight:600; font-size:15px;">Microsoft Power BI Data Analyst</div>
+        <div style="font-size:13px; color:var(--muted); margin-top:6px;">Professional certificate &middot; Online</div>
+      </div>
+
+      <div style="border:1px solid var(--line); border-radius:14px; padding:22px; background:var(--panel);">
+        <div class="mono" style="font-size:12px; color:var(--muted); margin-bottom:8px;">Coursera &middot; Feb 2025</div>
+        <div style="font-weight:600; font-size:15px;">Microsoft Excel (Formulas &amp; Functions)</div>
+        <div style="font-size:13px; color:var(--muted); margin-top:6px;">Project-based</div>
+      </div>
+
+      <div style="border:1px solid var(--line); border-radius:14px; padding:22px; background:var(--panel);">
+        <div class="mono" style="font-size:12px; color:var(--muted); margin-bottom:8px;">NAVTTC &middot; Sep 2023</div>
+        <div style="font-weight:600; font-size:15px;">Data Mining &amp; Business Intelligence</div>
+        <div style="font-size:13px; color:var(--muted); margin-top:6px;">Work-based training</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" style="padding:clamp(48px,7vw,88px) clamp(20px,5vw,72px); border-bottom:1px solid var(--line); background:var(--panel);">
+    <div class="mono" style="font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-ink);">05 — Projects</div>
+    <h2 style="font-size:clamp(24px,2.6vw,32px); margin-top:10px; margin-bottom:28px;">Selected projects</h2>
+    <div style="display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px;">
+
+      <div style="border:1px solid var(--line); border-radius:16px; padding:26px; background:var(--ground);">
+        <div style="width:40px; height:40px; border-radius:10px; background:var(--accent); margin-bottom:16px;"></div>
+        <h3 style="font-size:17px; font-weight:600;">Sales Analysis of a Superstore</h3>
+        <div class="mono" style="font-size:12px; color:var(--muted); margin:6px 0 12px;">Python &middot; Power BI</div>
+        <p style="font-size:14.5px; line-height:1.65; color:var(--muted); margin:0;">Analyzed transactional data to uncover sales trends, top-performing categories, regional performance, and profit margins. Built dashboards in Power BI and used Python (Pandas, Matplotlib) for cleaning and visualization, surfacing insights to improve product mix and regional strategy.</p>
+      </div>
+
+      <div style="border:1px solid var(--line); border-radius:16px; padding:26px; background:var(--ground);">
+        <div style="width:40px; height:40px; border-radius:10px; background:var(--accent); margin-bottom:16px;"></div>
+        <h3 style="font-size:17px; font-weight:600;">COVID-19 Dashboard</h3>
+        <div class="mono" style="font-size:12px; color:var(--muted); margin:6px 0 12px;">Power BI &middot; Power Query &middot; DAX</div>
+        <p style="font-size:14.5px; line-height:1.65; color:var(--muted); margin:0;">Interactive dashboard visualizing daily COVID-19 cases, recoveries, and deaths across Pakistan by province and date. Used Power Query for transformation and DAX for calculated metrics, letting users filter by region and timeframe for trend analysis.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section style="padding:clamp(48px,7vw,88px) clamp(20px,5vw,72px); border-bottom:1px solid var(--line);">
+    <div class="mono" style="font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-ink);">06 — Education</div>
+    <h2 style="font-size:clamp(24px,2.6vw,32px); margin-top:10px; margin-bottom:28px;">Education</h2>
+    <div style="display:flex; gap:28px; flex-wrap:wrap;">
+      <div style="flex:0 0 160px; color:var(--muted); font-size:14px;" class="mono">2021 — 2025</div>
+      <div style="flex:1 1 300px;">
+        <h3 style="font-size:17px; font-weight:600;">Bachelor in Data Science</h3>
+        <div style="font-size:14px; color:var(--muted); margin-top:4px;">The Islamia University of Bahawalpur &middot; Bahawalpur, Pakistan</div>
+        <p style="font-size:14.5px; line-height:1.65; color:var(--muted); margin-top:10px; max-width:70ch;">Built a strong foundation in data analytics, database systems, machine learning, statistics, and business intelligence, with hands-on work in Python, SQL, Power BI, and Excel through coursework and capstone projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <footer id="contact" style="padding:clamp(48px,7vw,88px) clamp(20px,5vw,72px); background:var(--ink); color:var(--ground);">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:36px;">
+      <div style="flex:1 1 320px; max-width:520px;">
+        <h2 style="font-size:clamp(26px,3vw,36px); color:var(--ground);">Let's talk data.</h2>
+        <p style="margin-top:14px; font-size:15px; line-height:1.7; opacity:0.72;">Open to database administration, BI, and data operations roles. Feel free to reach out — I usually reply within a day.</p>
+      </div>
+      <div style="flex:0 1 320px; display:flex; flex-direction:column; gap:12px; font-size:14.5px;">
+        <a href="mailto:muhammadabubakrajmal@gmail.com" style="color:var(--ground); opacity:0.85; text-decoration:none;">muhammadabubakrajmal@gmail.com</a>
+        <a href="tel:+923156036130" style="color:var(--ground); opacity:0.85; text-decoration:none;">+92 315 6036130</a>
+        <a href="https://www.linkedin.com/in/muhammad-abubakr-ajmal" style="color:var(--ground); opacity:0.85; text-decoration:none;">LinkedIn &middot; Muhammad AbuBakr Ajmal</a>
+        <a href="https://wa.me/923156036130" style="color:var(--ground); opacity:0.85; text-decoration:none;">WhatsApp</a>
+      </div>
+    </div>
+    <div style="margin-top:48px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.14); font-size:12.5px; opacity:0.5;">
+      &copy; 2026 Muhammad AbuBakr Ajmal
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
